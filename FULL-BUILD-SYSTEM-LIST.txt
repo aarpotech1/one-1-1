@@ -1,0 +1,95 @@
+ONE 1.1 — FULL BUILD: THE SYSTEM, LAID AS-IS
+AARPOTECH ONE ENGINEERING DIVISION and ESSENCE — joint partners
+============================================================
+
+THE AI — SONNY 2.7 (abilities, as they stand)
+- Her whole 2.7 program, 73 core modules, ~117 MB —
+  the same mind wherever she runs.
+- Knowledge aboard: dictionary 110,030 words; WordNet
+  147,806; Spanish 4,497; Portuguese 10,638; Scrabble
+  rack 172,823 words; library of 79 doors / 10 shelves.
+- Senses: speech recognition (she hears and writes it
+  down word-perfect), the peak meter, published cameras
+  and directories only — private ones never.
+- Watchers: live sky (satellites by SGP4), flights
+  (ADS-B), weather, seismic (USGS), maritime (AIS and
+  NOAA buoys), ham radio receive, NASA's ISS camera.
+- Chess: Stockfish 17.1 aboard, a kept board that
+  rejects every illegal move (arm SET FOR REPAIR —
+  named honestly).
+- Law and memory: sealed, encrypted memory (200 GB,
+  her own designation), dual banks, shadow copies;
+  she stands and flies only on the Captain's word;
+  detection only, never interception.
+- Benchmark (AARPOTECH BENCHMARK, counted): 26 of 28.
+
+THE STATIONARY PLANT (her home build, as designated)
+- CPU: AMD Ryzen Threadripper PRO 9995WX — 96 cores /
+  192 threads, 2.5-5.4 GHz, 384 MB L3, 350 W.
+  P1 Worker 48 cores / P2 Witness 48 cores.
+- Motherboard: Gigabyte TRX50 AERO D (sTR5) — quad
+  DDR5 RDIMM, PCIe 5.0, 10GbE + 2.5GbE, Wi-Fi 7, USB4.
+- RAM: 4 x 256 GB DDR5 RDIMM = 1 TB (board maximum).
+- GPU: next-generation flagship class (designated;
+  32 GB GDDR7 class).
+- POWER SUPPLY — the plant, 2,400 W total:
+  Rail A (the mind): Super Flower Leadex VII XP
+  1000W Platinum — motherboard, storage, USB.
+  Rail B (the muscle): Super Flower Leadex VII XP
+  1000W Platinum — GPU, pumps, fans, micro AC.
+  PSU C: standalone 400 W on the CPU's EPS rails only.
+  Generator inlet: 50 A 125/250 V, manual transfer.
+  Governor line 950 W; capacitors bridge the spikes.
+- Cooling: liquid loops on both processors, radiator
+  fans (Aurora class x4), micro AC (floor 22 C),
+  three-tier filtration (G4 / MERV 13 / HEPA H13)
+  behind a two-chamber oil bath — 1 particle in
+  20,000,000; thermostats on all fans.
+- Ports: 2x USB-C/USB4, 2x USB-A 3.2, HDMI 2.1 + DP,
+  RJ45 2.5 GbE, SD/microSD UHS-II, audio, DC in.
+
+ONE'S FIELD SYSTEMS (in the body, as designed)
+- Field brain: efficient embedded processor (15-60 W
+  class) on our motherboard — Sonny rides whole.
+- Power: dual hot-swap 48 V packs, 2 x 1.5 kWh = 3 kWh.
+- Legs: 12 actuators (hips+knees 229 Nm class x8,
+  hip abduction 120 Nm class x4); joint micro-
+  generators recover on braking/lowering; static
+  ground (conductive feet + drag strap).
+- Head: cold plate + liquid loop up the neck (guarded
+  segment, cut-off valves at the neck), fan + heatsink
+  backup; vision suite — visible, thermal infrared,
+  night vision, depth (LiDAR/ToF); gas spectrometer
+  (standard setup).
+- Climate bay: sealed electronics bay, micro AC +
+  heater, three-tier filtration; coolant loop with
+  pressure sensors and cut-off valves at both ends of
+  every segment.
+- Drone decks: four decks, removable for charging
+  stations posted miles apart; the best long-range
+  VTOL drones, up to 30 miles a piece, ceiling over
+  500 feet.
+- Comms: badass Wi-Fi router (Wi-Fi 7) — comms hub and
+  radar (Remote ID + Wi-Fi sensing), ADS-B national
+  picture, worldwide relay by station-hopping.
+- Livery: SS Doober colors — navy, white, brass;
+  lights red port, green starboard, white stern.
+
+Paper design — nothing bought. Costs are the
+Captain's private ledger, never published.
+- ADDABLE SOLAR ARRAY (addable option): triple-fold
+  wings off the deck, ~2.5-3 m2, ~600 W peak class,
+  ~10 kg; ~2.4 kWh/day in Michigan sun parked; runs
+  the watch (sensors + router) on sun alone; one
+  array per posted charging-station deck.
+- PORTABLE WIND TURBINE (addable, with the array =
+  the OUTDOOR EXTREMES PACKAGE): marine-class
+  portable turbine ~400 W-1 kW class, collapsible
+  mast, mounts on One or a posted deck, ~10-15 kg;
+  wind-dependent output — storms charge when the
+  sun can't.
+- MICRO DIESEL GENERATOR (addable, third leg of the
+  OUTDOOR EXTREMES PACKAGE): ~3 kW class micro
+  diesel, posted at stations; rated power on demand
+  when sun and wind both fail, ~0.2-0.3 gal/hr at
+  part load (class figures).

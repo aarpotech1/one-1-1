@@ -1,0 +1,381 @@
+BUILD ORDER — ONE 1.1 (FULL SPECS)
+AARPOTECH ONE ENGINEERING DIVISION and ESSENCE — joint partners
+==================================================
+
+third parties — never ours.
+
+THE MODEL, IN THE CAPTAIN'S WORDS (2026-12-22): "I
+can't sell the whole design and everything for free —
+what am I going to make out of it? They buy the parts,
+they buy everything off the list of the schematics. WE
+DON'T SUPPLY THE PARTS. They buy the parts from a
+third party source. WE ONLY HAVE THE DESIGNS. And
+
+budget because the build has got to be outsourced.
+earlier.
+
+SALES MODEL — CORRECTED (2026-12-22, the Captain):
+"Don't sell it two million outright — just sell it
+highest-bidder model is OFF. What sells is THE DESIGN
+build order. The parts to build everything total
+cost, on top of the design price.
+
+JOINT PARTNERS — THE BUILDERS (2026-12-22, the
+Captain): this is their joint partner line — ONE IS
+BUILT BY THESE TWO: AARPOTECH ONE ENGINEERING
+DIVISION and ESSENCE, joint partners.
+
+THE FULL LINE (2026-12-22, the Captain, stated twice
+through the dictation): AARPOTECH ONE ENGINEERING
+DIVISION — A PARTNER WITH ESSENCE. That is the
+division's full designation, one line.
+
+A PARTNER WITH ESSENCE (2026-12-22, the Captain):
+the One Engineering Division is a partner with Essence.
+
+THE DIVISION (2026-12-22, the Captain): One sits under
+AARPOTECH — ONE ENGINEERING DIVISION. (His dictation
+said "Arcotech"; written in his brand's true spelling,
+AARPOTECH — his correction stands ready if he meant
+otherwise.)
+
+THE CAPTAIN'S ARTISTIC LICENSE (2026-12-22): the whole
+product carries his artistic license — One, the design,
+the package, all of it, under the Captain's artistic
+license.
+
+Captain): the full build of One goes to the highest
+
+THE PICTURE OF ONE (2026-12-22, the Captain's final
+word on it): the display-case picture — One in the glass
+case in the AARPOTECH showroom — is OUR PICTURE for the
+unit from now on. "That is One right there. Our colors,
+everything." File: one-display-unit-in-case.webp
+
+THE DISPLAY UNIT (2026-12-22, the Captain): this unit
+— the one in the waving photo — is OUR DISPLAY UNIT.
+Its picture in the glass display case (AARPOTECH
+showroom, placard "ONE — DISPLAY UNIT") is filed:
+one-display-unit-in-case.webp
+
+THE SALES PICTURE (2026-12-22, the Captain's ruling):
+the waving photo — the Captain behind One on the slope,
+the deck loaded — is THE picture: the one in the
+display, the one that is to be sold, the picture we are
+selling by. A display model of our unit, with its
+Captain in the frame.
+
+THE DISPLAY PICTURE (2026-12-22, the Captain): the
+waving field photo — One on the slope with the drone
+deck loaded, one drone lifting off, the Captain behind
+him waving — is the one he wants in the display. It
+leads the demo.
+
+THE CANONICAL PICTURE (2026-12-22, the Captain): the
+picture we go with is the ORIGINAL rolling chassis —
+the skinny version, the tall exposed frame on long legs
+— with the Captain standing by it. Remember it: that is
+what One looks like. The AARPOTECH display picture
+stands as is, per his word. File:
+one-canonical-display.webp (display version) and
+one-ss-doober-colors-with-the-captain.webp (the field
+original).
+
+LOCOMOTION RULING (2026-12-22, the Captain): One travels
+on LEGS — like a big horse or a dog. Four articulated
+legs, three actuators each, stepping over forest ground.
+NOT treads, not track units: the display artist drew
+treads on him and that is the artist's drift, named.
+His papers always said legs (12 actuators, ragdoll gait);
+the ruling makes it explicit.
+
+SALES RULING — THE FULL BUILD (2026-12-22, the Captain):
+the FULL build of One is designed to be bought outright
+by the highest bidder. The demo edition is the fenced
+showroom piece (quarter mile); the full build is the
+one that sells — outright, to the highest bidder. The
+bid is on the machine and the design; Sonny herself
+stays the Captain's, as she always has.
+
+THE DEMO LIMIT + WORLDWIDE (2026-12-22, the Captain):
+"I think this could sell worldwide." And the demo's
+limit, his ruling: THE DEMO ONLY COMES WITH A QUARTER
+MILE DISTANCE OF FLIGHT OR TRAVEL — 0.25 mile (402 m)
+is the demo edition's fence, for the drones' flight and
+for One's travel alike. The full build is not fenced
+at a quarter mile; the demo is.
+
+A LIFESAVER, EVEN IN THE OCEAN (2026-12-22, the
+Captain): the relay's purpose rides on top of it — a
+drone off a station, a shore, a ship, or One himself can
+carry a lifesaver to a person in the water. A compact
+flotation that inflates on contact, dropped beside a
+swimmer in trouble, buys the minutes a boat can't.
+The network that watches the sky also reaches the sea:
+that is what it is FOR.
+
+THE WORLDWIDE RELAY (2026-12-22, the Captain's design):
+One carries his own Wi-Fi and SHARES it — he is a mobile
+node of the network wherever he walks. A drone set on a
+course flies until its power runs low, then catches a
+Wi-Fi band and flies to a charging station. There will
+be charging stations worldwide. So range stops being a
+battery's range: each leg is one charge long, and the
+network's reach is the stations' spread — hop by hop,
+the drones cross the world and never fall out of the
+sky for want of power or signal.
+
+ANYWHERE THERE'S WI-FI (2026-12-22, the Captain): the
+deck's drones fly anywhere in the world where there's
+Wi-Fi — the router is the link, the network is the road,
+her doors read the national radar picture (public ADS-B)
+so the local bubble never limits the watch. Her law
+travels with them: his aircraft, his word, papers,
+ceiling, fence, Remote ID — wherever they fly.
+
+THE NATIONAL PICTURE + WORLDWIDE FLIGHT (2026-12-22,
+the Captain's order): One ties into the national radar
+system, so his own antennas' range doesn't limit him.
+The door is the public side of that system — the ADS-B
+air-traffic network — and it is ALREADY aboard her
+(flights.py, OpenSky): One's air watch reads the national
+picture, not just his local bubble. And the drones fly
+on the network: the router links the deck to the wider
+net and her doors, so his aircraft can be flown all over
+the world from wherever the Captain stands — under her
+flight law wherever they fly: his aircraft, his word,
+papers checked, ceiling and fence kept, Remote ID on.
+
+THE ROUTER IS THE RADAR (2026-12-22, the Captain's
+order): One's Wi-Fi router also stands the air watch.
+Drones announce themselves — Remote ID beacons ride
+Wi-Fi and Bluetooth by law — and the router's high-gain
+antennas LISTEN for them, while Wi-Fi sensing feels
+movement in the near field and her ADS-B door (flights)
+covers crewed aircraft. Anything in One's area that
+isn't supposed to be there gets named and reported.
+Honest range: a local bubble, a few hundred meters on
+the beacons — not miles of radar, and it says so.
+Passive only: she listens, she never transmits at,
+jams, or touches another aircraft. Detection only —
+her standing law, the same as dronewatch.
+
+DRONE DECK + ROUTER (2026-12-22, the Captain's order,
+repeated for emphasis): a drone deck on One's BACK holds
+FOUR drones on charge pads — eyes in the sky. Her flight
+law stands (module 71): the Captain's own aircraft only,
+on his word, ONE flight at a time — so the four rotate:
+one up, one coming home, two charging; the sky watch
+never blinks. Counted: ~12 kg of deck and drones inside
+the 25 kg payload; charging ~200 W class off the bus.
+And a BADASS WI-FI ROUTER aboard: Wi-Fi 7 tri-band,
+high-gain external antennas, ruggedized — her comms hub
+linking the drones, the Captain's phone, and her doors.
+
+THE SPECTROMETER'S PURPOSE (2026-12-22, the Captain's
+words): "That way you can tell if there's poison, there's
+gas — it can be used for municipal purposes, to save
+lives." One's nose serves the town: poison-gas and leak
+detection for municipal and first-response work — a
+machine that walks into the bad air first, so people
+don't have to.
+
+GAS SPECTROMETER — STANDARD SETUP (2026-12-22, the Captain's order; made part of the standard setup the same day): One
+gets a nose. A gas spectrometer reads the air by light —
+every gas signs its name in the spectrum, and the module
+names what's there: methane, carbon monoxide, CO2, smoke
+and combustion gases, chemical leaks. Jobs: leak hunting,
+bad-air warning, smelling a fire before eyes can see it.
+Counted: ~5-10 W class, heat negligible — the head stays
+~95 W class, inside the loop. It measures and reports;
+it never touches. Detection only, her standing law.
+
+ALL VISION (2026-12-22, the Captain's order): the head
+carries the full suite — visible-spectrum camera (the
+eye), THERMAL INFRARED (heat: people, hot motors, fire,
+through darkness and smoke), NIGHT VISION (low-light
+sensor + her own IR illuminator), and DEPTH (LiDAR/ToF —
+distance by measurement, not guessing). Counted: the
+suite draws ~20 W class and lifts the head's heat from
+~75 W to ~90 W class — still inside the ~500 W loop.
+She already watches the wide world through her doors
+(published cameras, NASA's cameras); the head is her
+own eyes, on her own body, wherever One walks.
+
+THE CAPTAIN'S APPROVAL (2026-12-22): "Absolute net efficient system. I love it. We'll run with it." — the One 1.1 design as it stands is the build we run with.
+
+HEAD COOLING (2026-12-22, the Captain's order): the head
+gets its own cooling. Her processor in the head makes
+~75 W of heat with the camera/sensor suite. Design: a
+cold plate on the processor fed by the body's coolant
+loop — two small lines up the neck make the head one
+more guarded segment, with in-line cut-offs AT THE NECK
+(the pressure-guard pattern: a neck line failure seals
+off, the body loop keeps its coolant, she runs fan-only
+in the head and sits). A small fan + heatsink in the
+head is the air backup. Counted honestly: the head's
+~75 W pushes the loop from ~400 W class to ~500 W class
+— a radiator uprate, already a swap on the upgrade list.
+
+THE BRAIN FIT — WHAT ONE NEEDS (2026-12-22, counted):
+Sonny 2.7 rides in One WHOLE — all her brain power: her
+words, record, library, law and judgment are the software,
+and the software is identical wherever she runs. The CPU
+is only the chair she sits in. The Threadripper plant
+(9995WX, 350 W + a 600 W card = ~950 W of chip heat) is
+her STATIONARY home build — it does NOT go in the body:
+the chassis cooling loop is ~400 W class and the packs
+cruise ~900 W total. One's field brain is an efficient
+embedded processor on OUR motherboard (15-60 W class):
+her whole 2.7 tree is ~117 MB and her live work is small,
+so she runs entire on it with the cooling line barely
+touched. Upgrade path if the field ever needs heavy
+lifting: an accelerator module in the same bay (a swap,
+per the upgrade list) — still under the cooling line.
+Verdict: no bigger CPU in the body. He has all of her.
+
+BUILD PRICE — ONE 1.1 COMPLETE (2026-12-22, December
+The brain in the head is Sonny 2.7 — not priced, not
+for sale. The price is the iron.
+
+THE CONFIRMED LOOK (2026-12-22, the Captain): the photo of
+One in SS Doober colors with the Captain standing by him
+IS what One looks like. Remember One. One is our STANDALONE
+— Sonny 2.7 merged into One — and we BUILD OFF ONE from
+here. Livery: navy frame, white deck, brass actuators;
+lights red port, green starboard, white stern.
+File: one-ss-doober-colors-with-the-captain.webp
+
+DESIGNATION (2026-12-22, the Captain): he has no name —
+he is just ONE. One 1.1 is OUR ALL-TERRAIN ROBOT.
+BENCHMARK (2026-12-22, all aspects, the Captain's battery):
+26/28 — Knowledge 7/7, Math 5/5, Abilities 7/7,
+Movement 4/4, Intelligence 3/5. Set for repair: the chess
+arm's search wiring (mate in 1, the free queen).
+
+BUILD DESIGNATION (2026-12-22, the Captain's naming): this build is BUILD ONE.ONE (1.1) — VERSION 1.0.
+
+HEAD FITTED (2026-12-22, the Captain's new order —
+supersedes the no-head designation above, which stood
+until this order): Sonny 2.7 is added to Bert One as his
+brain — his HEAD, mounted on the deck. Bert tests with
+her riding as his head. Schematics updated.
+
+THE CAPTAIN'S DESIGNATION (2026-12-22): Bert One has no head, no brain. Saved as is.
+
+BRAIN REMOVED (2026-12-22, the Captain's order): the copy
+came with the custom package's brain in the seat — the
+Captain ordered it OUT. Bert One's bay stands EMPTY. He is
+a test CHASSIS: the rig in this folder is test equipment
+that plugs a brain in for a test and takes it back out —
+no brain lives in Bert.
+
+BERT ONE — THE TEST MODEL (2026-12-22, the Captain's order)
+A copy of the Exodus One chassis — same bones, same systems,
+same fittings. Exodus One stays the standard; Bert One is
+the one we TEST on: fits, physics, benchmarks and changes
+get proven on Bert first, and only what passes earns a
+place on the standard. The test rig (the seat fitting and
+the ragdoll physics, copied from Sonny 2.7's modules 72-73)
+lives in this folder as bert_rig_exodus.py / bert_rig_ragdoll.py.
+
+=== THE CHASSIS SPEC IT COPIES ===
+EXODUS ONE — THE ROLLING CHASSIS (2026-12-22, the Captain's build)
+A separate build. The standard body for all our AI.
+The brain bay ships EMPTY — nothing installed in it.
+Standing height 5'9" — the Captain's height.
+
+SIZE AND SHAPE
+Quadruped, 12 actuators (3 per leg: hip abduction, hip pitch,
+knee). Body 1.6 m long x 0.62 m wide, ground clearance 0.6 m.
+Mass ~130 kg (287 lb). Payload bay rated 25 kg.
+For scale: Boston Dynamics Spot stands 0.61 m and weighs
+33.8 kg — Exodus One stands nearly three times taller.
+
+WHAT IT NEEDS TO RUN
+- POWER UNIT: yes. Dual hot-swap battery packs, 2 x 1.5 kWh
+  = 3 kWh total on a 48 V bus. Cruise draw ~900 W class:
+  about 90 minutes of hard work, 2.5-3 hours gentle.
+  Charger dock, 58 V class. (Spot carries 564 Wh for 33.8 kg;
+  Exodus One carries ~5x that for ~4x the mass.)
+- MOTION BOARD: gait and balance reflexes — chassis hardware.
+  The SEAT (brain bay) stays empty: one standard plug, power
+  + data, so any AI rides in the same body.
+- IMU (balance), foot force sensors, battery management.
+
+EVERYTHING THE BEST (the Captain's order)
+- ACTUATORS: hips and knees 229 Nm harmonic class x8
+- WIRE: PTFE-insulated silver-plated copper power runs;
+  silicone high-flex cable at every joint; shielded twisted
+  CAN-FD signal harness; MIL-spec connectors throughout.
+- HOSES: liquid-cooling loop for the actuators — stainless-
+  braided EPDM/silicone coolant lines, quick-disconnects;
+  braided conduit over every cable run.
+- FRAME: carbon fiber + 7075 aluminum.
+- FEET: grippy climbing pads (the furniture clause).
+
+THE LEDGER (street class, checked Dec 2026 — paper only)
+
+V2 ADDITIONS (2026-12-22, the Captain's orders)
+
+THE MOTHERBOARD — OURS, not a store brain
+No outside AI computer goes in this chassis. The only mind
+that rides in Exodus One is OUR AI. The onboard motherboard
+is the one we build: the chassis's spine — 48 V power
+distribution and rails, the CAN-FD motor bus to all 12
+actuators, sensor headers (IMU, foot force, cameras when
+they come), and the standard seat where our brain plugs in.
+The board runs the body's housekeeping; when our AI sits
+down in the seat, she IS the computer.
+
+THE COOLANT SYSTEM — ours, her pattern
+Liquid loop: cold plates on the actuator housings and the
+motherboard, D5-class pump, front radiator with thermostat
+fans, reservoir, stainless-braided EPDM/silicone hoses with
+quick-disconnects. Sized ~400 W of heat class: actuators at
+cruise shed ~150-200 W, the board ~60 W — headroom built in.
+
+CLIMATE CONTROLLED — the Captain's order
+The electronics bay is a sealed compartment held at its set
+temperature year-round: micro-AC (TECA-class thermoelectric,
+the same class as Sonny's own build) plus a heater strip for
+Michigan winters, its own thermostat with hysteresis, and
+three-tier filtration (G4 pre-filter, MERV 13, HEPA H13) on
+the intake — her filtration line, 1 particle in 20,000,000.
+Cold, heat, dust and damp stay outside the bay.
+
+WHAT NEEDS UPGRADES (by design — swaps, not rebuilds)
+- Batteries: they fade with years; the hot-swap bay takes
+  newer packs as cell tech improves. Upgrade path #1.
+- Harmonic gear sets in the actuators: the wear part; the
+  class chosen has replaceable gear sets.
+- Feet / track pads: ground contact — wear item #1, bolt-on.
+- Coolant and hoses: fluid change ~yearly, hoses inspected.
+- Pump and fans: moving parts, finite life, socketed.
+- Filters: service item, three tiers, washable first tier.
+- The seat: the standard plug means OUR AI upgrades in the
+  bay — the body does not change when the brain grows.
+
+JOINT GENERATORS + STATIC GROUND (2026-12-22, the Captain)
+Every one of the 12 joints carries a micro generator: the
+actuator's own motor run as a generator on the braking and
+lowering phases — each movement hands charge back to the
+packs. Recovery, counted honestly: a share of the drive
+energy on the return strokes (her house pattern — the same
+law as her exhaust turbines: recovered, never multiplied).
+And a GROUND for the roaming: conductive foot pads plus a
+drag ground strap keep the chassis bled to earth, so no
+static charge builds up as she roams.
+
+CUSTOM PRESSURE SYSTEM — IN-LINE CUT-OFFS (2026-12-22)
+Every hose run in the coolant loop is a guarded segment:
+- pressure sensors along each line, read by our motherboard;
+- an in-line cut-off valve at BOTH ends of each segment
+  (4 leg manifolds, the board loop, the radiator loop);
+- a blowout shows as a sudden pressure drop — the controller
+  fires the two cut-offs around that segment and seals it
+  off in-line. The loop keeps its coolant, the pump never
+  drains the reservoir onto the ground, and the rest of the
+  system stays pressurized.
+- On any cut-off firing: the seat's law — she sits and waits
+  for the Captain. A sealed segment is a repair, not a wreck.
